@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Ignore all datasets
+dataset/*
+
+# Except these two
+!dataset/Telco_customer_churn.csv
+!dataset/WithNewFeature_Dataset.csv
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Cache
+.cache/
+
+# Models
+models/
+*.pkl
+
+# Reports
+reports/model_comparison.csv
